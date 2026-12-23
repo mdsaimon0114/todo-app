@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #06130e;
+  background-image: radial-gradient(
+    ellipse 70% 55% at 50% 0%,
+    rgba(16, 201, 129, 0.14),
+    transparent 70%
+  );
+  background-attachment: fixed;
+  color: #f4faf7;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-content: center;
+  width: min(460px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+h1 {
+  grid-column: 1 / -1;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: clamp(1.9rem, 5vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #f4faf7;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(167, 243, 208, 0.17);
+  background-color: rgba(15, 35, 27, 0.88);
+  color: #f4faf7;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input::placeholder {
+  color: #7d968a;
+}
+
+input:focus {
+  border-color: #10c981;
+  box-shadow: 0 0 0 3px rgba(16, 201, 129, 0.18);
+}
+
+body > button {
+  padding: 12px 22px;
+  border: 1px solid rgba(16, 201, 129, 0.55);
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(180deg, #10c981 0%, #087a50 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 10px 24px -10px rgba(16, 201, 129, 0.55);
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+body > button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.36),
+    0 14px 28px -10px rgba(16, 201, 129, 0.7);
+}
+
+body > button:active {
+  transform: translateY(0);
+}
+
+ul {
+  grid-column: 1 / -1;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 12px 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(167, 243, 208, 0.17);
+  background-color: rgba(15, 35, 27, 0.88);
+  color: #f4faf7;
+  font-size: 0.95rem;
+  word-break: break-word;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 12px 28px -18px rgba(0, 0, 0, 0.7);
+  transition: border-color 0.2s ease;
+}
+
+li:hover {
+  border-color: rgba(16, 201, 129, 0.38);
+}
+
+.del {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 1px solid rgba(167, 243, 208, 0.16);
+  background-color: rgba(255, 255, 255, 0.04);
+  color: #9cb3a8;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.del:hover {
+  background-color: rgba(239, 68, 68, 0.14);
+  border-color: rgba(239, 68, 68, 0.38);
+  color: #fca5a5;
+}
+
+@media (max-width: 420px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+}
