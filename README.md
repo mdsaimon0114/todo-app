@@ -2,7 +2,7 @@
 
 A clean, minimal to-do list built with vanilla HTML, CSS, and JavaScript using DOM event delegation.
 
-**Live Demo:** https://mdsaimon0114.github.io/todo-app/ *(available after enabling GitHub Pages)*
+**Live Demo:** https://mdsaimon0114.github.io/todo-app/
 
 ## What It Does
 
